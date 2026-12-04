@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+models/
+*.part
+# Per-setup data written by the script (your arm poses and hand calibration)
+hand_teleop_poses*.json
+hand_calib.json
+*.csv
+.DS_Store

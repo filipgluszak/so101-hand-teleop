@@ -1,0 +1,5 @@
+lerobot[feetech]>=0.6
+mediapipe>=0.10.20
+opencv-python
+numpy
+pyserial
