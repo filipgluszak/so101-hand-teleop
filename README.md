@@ -2,6 +2,10 @@
 
 Control an [SO-101 robot arm](https://github.com/TheRobotStudio/SO-ARM100) with your bare hands in front of a webcam. No gloves, no leader arm, no markers: hand tracking runs on the CPU with Google MediaPipe, and the arm is driven through [LeRobot](https://github.com/huggingface/lerobot).
 
+**▶ [Watch the demo video](https://youtu.be/NZrKkhR3_HY)**
+
+[![SO-101 hand teleop demo video](https://img.youtube.com/vi/NZrKkhR3_HY/hqdefault.jpg)](https://youtu.be/NZrKkhR3_HY)
+
 - **One or two arms**: drive the follower with either hand, or use `--arms both` to drive the follower with your left hand and the leader arm (as a second robot) with your right.
 - **Taught poses, no kinematics**: you show the arm a few poses by hand (rest, plus "down" and "up" at near, mid and far reach). Hand movements blend between them, so a low hand puts the jaws at table height at any reach.
 - **Hand calibration**: a 9-step on-screen routine maps your own comfortable hand range to the arm's full range.
